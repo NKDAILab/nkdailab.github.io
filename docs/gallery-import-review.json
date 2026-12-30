@@ -3,9 +3,16 @@
   "sourceSha256": "7902cc2486d1a8d8502940a5265b15274aee2de6089397dc982a7e216150e61b",
   "sourcePhotos": 53,
   "retainedExistingPhotos": 1,
-  "totalGalleryPhotos": 54,
+  "totalGalleryPhotos": 58,
   "suppliedImageBytes": 54374443,
   "policy": "Use the already-compressed JPEG files from 相册2.0.rar byte for byte, with no second compression, resizing, conversion or metadata stripping. Match the exported filenames to the previous originals, preserve photo order and logical IDs, share assets across both languages, and remove superseded large copies from public/images/gallery.",
+  "additionalPhotos": {
+    "source": "../info",
+    "date": "2026-12-30",
+    "sourcePhotos": 4,
+    "suppliedImageBytes": 915376,
+    "policy": "Copy the supplied JPEG files byte for byte to public/images/gallery/album-<first 12 hex characters of SHA-256>.jpg, append them in supplied filename order with bilingual numbered captions, and record each source file and checksum in records."
+  },
   "previousImport": {
     "source": "../info/相册",
     "sourcePhotos": 53,
@@ -1130,6 +1137,50 @@
         "width": 5796,
         "height": 3441
       }
+    },
+    {
+      "id": "album-c45b6b98e4c1",
+      "source": "../info/微信图片_20261230003640_3620_649.jpg",
+      "destination": "/images/gallery/album-c45b6b98e4c1.jpg",
+      "sha256": "c45b6b98e4c11aabc0856df8b7f53c2a01774b23e6c67930281b8b6c5c49285d",
+      "bytes": 215406,
+      "width": 1280,
+      "height": 1707,
+      "unmodified": true,
+      "decodedSuccessfully": true
+    },
+    {
+      "id": "album-e090db5dd657",
+      "source": "../info/微信图片_20261230003640_3622_649.jpg",
+      "destination": "/images/gallery/album-e090db5dd657.jpg",
+      "sha256": "e090db5dd657dc75d52953e4da468ba414abf9cd6d4d6f91b9fbb23ae0891b3c",
+      "bytes": 200147,
+      "width": 1707,
+      "height": 1280,
+      "unmodified": true,
+      "decodedSuccessfully": true
+    },
+    {
+      "id": "album-e137baee1b22",
+      "source": "../info/微信图片_20261230004054_3632_649.jpg",
+      "destination": "/images/gallery/album-e137baee1b22.jpg",
+      "sha256": "e137baee1b22083aaf0ecfbceaae71a3c4d408e7648ef021db64757c95ad8824",
+      "bytes": 241390,
+      "width": 1707,
+      "height": 1280,
+      "unmodified": true,
+      "decodedSuccessfully": true
+    },
+    {
+      "id": "album-3c3d7549221b",
+      "source": "../info/微信图片_20261230004220_3636_649.jpg",
+      "destination": "/images/gallery/album-3c3d7549221b.jpg",
+      "sha256": "3c3d7549221b4a2aaa4452d190d6deb6a1785f9fc4c64beeb831075859630afa",
+      "bytes": 258433,
+      "width": 1707,
+      "height": 1280,
+      "unmodified": true,
+      "decodedSuccessfully": true
     }
   ]
 }

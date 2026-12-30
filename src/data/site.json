@@ -5767,6 +5767,50 @@
         "zh": "实验室相册 · 53",
         "en": "Lab album · 53"
       }
+    },
+    {
+      "id": "album-c45b6b98e4c1",
+      "image": "/images/gallery/album-c45b6b98e4c1.jpg",
+      "original": "/images/gallery/album-c45b6b98e4c1.jpg",
+      "width": 1280,
+      "height": 1707,
+      "caption": {
+        "zh": "实验室相册 · 54",
+        "en": "Lab album · 54"
+      }
+    },
+    {
+      "id": "album-e090db5dd657",
+      "image": "/images/gallery/album-e090db5dd657.jpg",
+      "original": "/images/gallery/album-e090db5dd657.jpg",
+      "width": 1707,
+      "height": 1280,
+      "caption": {
+        "zh": "实验室相册 · 55",
+        "en": "Lab album · 55"
+      }
+    },
+    {
+      "id": "album-e137baee1b22",
+      "image": "/images/gallery/album-e137baee1b22.jpg",
+      "original": "/images/gallery/album-e137baee1b22.jpg",
+      "width": 1707,
+      "height": 1280,
+      "caption": {
+        "zh": "实验室相册 · 56",
+        "en": "Lab album · 56"
+      }
+    },
+    {
+      "id": "album-3c3d7549221b",
+      "image": "/images/gallery/album-3c3d7549221b.jpg",
+      "original": "/images/gallery/album-3c3d7549221b.jpg",
+      "width": 1707,
+      "height": 1280,
+      "caption": {
+        "zh": "实验室相册 · 57",
+        "en": "Lab album · 57"
+      }
     }
   ],
   "researchDirections": [
